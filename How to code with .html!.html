@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    body {
+        color: yellow;
+    }
+    .curved-button {
+        border-radius: 12px;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding .html with Cherif D. SHEMA.</title>
+</head>
+<body>
+ <h1 style="text-align: center; color: bisque; font-style: oblique;">.html basics!</h1>
+ <h2 style="color: antiquewhite;">How to get the basic lines if code.</h2>
+ <p>Just press shift 1 (!) and click enter.</p>
+ <h2 style="color: antiquewhite;">How to change the title.</h2>
+ <p>If your codes weren't interupted, then on line 6, there is the code title and between the > and the < there is the word "Document", just delete it and write what you want to make the title.</p>
+ <h2 style="color: antiquewhite;">How to make a heading.</h2>
+ <p>Normaly for un-interupted basic lines of code there is a free line (line 9). There, you can write all diffrent lines of code. In there you can write h. When you write h it gives you options between h1, h2, etc. h1 means the main heading and all others are diffrent levels of sub headings.</p>
+ <h2 style="color: antiquewhite;">How to make a paragraph.</h2>
+ <p>In that same free space mentioned in the headings section, type p, click enter, and write what you want to write.</p>
+ <h2 style="color: antiquewhite;">How to make a list.</h2>
+ <p>In that same free space mentioned in the headings section, type ol (numbered list) or ul (bulleted list), click enter twice, type li, click enter, type the first element, and continue.</p>
+ <h2 style="color: antiquewhite; font-style: initial;">5 fun facts about .html!</h2>
+ <ol>
+    <li>Before it was finalized, HTML 4.0 was developed under the secret code name "Cougar".</li>
+    <li>Did you know that Sir Tim Berners-Lee, the same person who invented the foundational protocols of the World Wide Web, is the one who made .html!</li>
+    <li>I bet you didn't know that as of 2026, .html is actualy 35 years old.</li>
+    <li>Did you know Berners-Lee created HTML because scientists at CERN struggled to share documents between different types of computers. It started as a simple "document-sharing hack".</li>
+    <li>Did you know that this website itself was coded using .html!</li>
+ </ol>
+  <button class="curved-button" onclick="toggleBackground()" style="color: black; background-color: gold;">Night mode</button>
+  <script>
+        function toggleBackground() {
+            let bodyStyle = document.body.style.backgroundColor;
+            if (bodyStyle === "black") {
+                document.body.style.backgroundColor = "white";
+            } else {
+                document.body.style.backgroundColor = "black";
+            }
+        }
+    </script>
+
+</body>
+</html>
